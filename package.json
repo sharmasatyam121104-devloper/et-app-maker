@@ -1,0 +1,19 @@
+{
+  "name": "et-app-maker",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "et-app-maker": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "fileData.js"
+  ],
+  "keywords": [
+    "express",
+    "typescript",
+    "cli"
+  ],
+  "author": "Satyam Sharma",
+  "license": "MIT"
+}
